@@ -15,7 +15,7 @@ import {
 } from "@mui/icons-material";
 import Section from "./Section";
 import EmailRow from "./EmailRow";
-import { db } from "./firebase";
+import { db } from "../firebase";
 import { collection, getDocs, orderBy, query } from "firebase/firestore";
 
 const EmailList = () => {

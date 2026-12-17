@@ -1,8 +1,8 @@
 import React from "react";
 import "./Login.css";
-import loginLogo from "./assets/login_logo.webp";
-import { login } from "./features/userSlice";
-import { auth } from "./firebase";
+import loginLogo from "../assets/login_logo.webp";
+import { login } from "../features/userSlice";
+import { auth } from "../firebase";
 import { useDispatch } from "react-redux";
 import { Button } from "@mui/material";
 import { getAuth, GoogleAuthProvider, signInWithPopup } from "firebase/auth";

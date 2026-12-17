@@ -4,7 +4,7 @@ import { Checkbox, IconButton } from "@mui/material";
 import { LabelImportant, StarBorderOutlined } from "@mui/icons-material";
 import { useNavigate } from "react-router-dom";
 import { useDispatch } from "react-redux";
-import { selectMail } from "./features/mailSlice";
+import { selectMail } from "../features/mailSlice";
 
 const EmailRow = ({ id, title, subject, description, time }) => {
   const navigate = useNavigate();

@@ -16,7 +16,7 @@ import {
 } from "@mui/icons-material";
 import SidebarOption from "./SidebarOption";
 import { useDispatch } from "react-redux";
-import { openSendMessage } from "./features/mailSlice";
+import { openSendMessage } from "../features/mailSlice";
 
 const Sidebar = () => {
   const dispatch = useDispatch();

@@ -1,14 +1,14 @@
 import "./App.css";
-import Header from "./Header";
-import Sidebar from "./Sidebar";
-import Mail from "./Mail";
-import EmailList from "./EmailList";
-import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
-import SendMail from "./SendMail";
+import Header from "./components/Header";
+import Sidebar from "./components/Sidebar";
+import Mail from "./components/Mail";
+import EmailList from "./components/EmailList";
+import { HashRouter as Router, Routes, Route } from "react-router-dom";
+import SendMail from "./components/SendMail";
 import { useDispatch, useSelector } from "react-redux";
 import { selectSendMessageIsOpen } from "./features/mailSlice";
 import { login, selectUser } from "./features/userSlice";
-import Login from "./Login";
+import Login from "./components/Login";
 import { useEffect } from "react";
 import { auth } from "./firebase";
 
