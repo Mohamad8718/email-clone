@@ -1,0 +1,45 @@
+.sidebarOption {
+  display: flex;
+  align-items: center;
+  height: 40px;
+  padding: 0 25px 0 10px;
+  border-top-right-radius: 20px;
+  border-bottom-right-radius: 20px;
+  cursor: pointer;
+  color: #818181;
+}
+
+.sidebarOption:hover,
+.sidebarOption:hover > .sidebarOption__number,
+.sidebarOption:hover > .sidebarOption__title,
+.sidebarOption--active,
+.sidebarOption--active > .sidebarOption__number,
+.sidebarOption--active > .sidebarOption__title {
+  background-color: #fcecec;
+  color: #c04b37;
+  font-weight: 750 !important;
+}
+
+.sidebarOption > .MuiSvgIcon-root {
+  padding: 5px;
+}
+
+.sidebarOption__title {
+  flex: 1;
+  margin-left: 10px;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.sidebarOption__number {
+  display: none;
+  font-weight: 300;
+}
+
+.sidebarOption--active > .sidebarOption__number {
+  display: inline !important;
+}
+
+.sidebarOption:hover > .sidebarOption__number {
+  display: inline;
+}
