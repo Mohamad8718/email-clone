@@ -7,6 +7,6 @@ export default defineConfig({
     // Remove this `apply` property to enable devtools for build as well
     apply: "serve",
   },
-  base: "./gmail-clone",
+  base: process.env.VITE_BASE_PATH || "/gmail-clone",
   plugins: [react()],
 });
